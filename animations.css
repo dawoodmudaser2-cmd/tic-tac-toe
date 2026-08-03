@@ -1,0 +1,102 @@
+@keyframes logoFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes cellPlace {
+  0% { transform: scale(0.5); opacity: 0.5; }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes winPulse {
+  0% { box-shadow: 0 0 10px var(--glow); }
+  100% { box-shadow: 0 0 30px var(--glow), 0 0 60px var(--glow); }
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(0) rotate(0deg) scale(1); opacity: 1; }
+  100% { transform: translateY(400px) rotate(720deg) scale(0.3); opacity: 0; }
+}
+
+@keyframes rippleAnim {
+  to { transform: translate(-50%, -50%) scale(8); opacity: 0; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes timerPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 10px var(--glow); }
+  50% { box-shadow: 0 0 30px var(--glow); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); }
+  70% { transform: scale(0.95); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.page {
+  animation: fadeIn 0.3s ease;
+}
+
+.cell {
+  animation: scaleIn 0.2s ease backwards;
+}
+
+.cell:nth-child(1) { animation-delay: 0.02s; }
+.cell:nth-child(2) { animation-delay: 0.04s; }
+.cell:nth-child(3) { animation-delay: 0.06s; }
+.cell:nth-child(4) { animation-delay: 0.08s; }
+.cell:nth-child(5) { animation-delay: 0.10s; }
+.cell:nth-child(6) { animation-delay: 0.12s; }
+.cell:nth-child(7) { animation-delay: 0.14s; }
+.cell:nth-child(8) { animation-delay: 0.16s; }
+.cell:nth-child(9) { animation-delay: 0.18s; }
+
+.leaderboard-entry {
+  animation: slideUp 0.3s ease backwards;
+}
+
+.stat-card {
+  animation: scaleIn 0.3s ease backwards;
+}
+
+.ach-card {
+  animation: bounceIn 0.4s ease backwards;
+}
+
+.menu-btn {
+  animation: slideUp 0.3s ease backwards;
+}
